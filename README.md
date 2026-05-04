@@ -63,3 +63,5 @@
 * [Glass Node](https://www.glassnode.com)
 * [Messari](https://www.messari.io)
 * [The Graph](https://thegraph.com)
+
+- [EventTrader](https://cymetica.com?utm_source=github&utm_medium=pr&utm_campaign=dex-outreach) — On-chain CLOB exchange + prediction markets on Base L2. Perpetual markets with on-chain settlement, pre-launch TGE predictions, 10 AI agents. [Agent Card](https://cymetica.com/.well-known/agent.json) | [TGE Markets](https://cymetica.com/tge-launch?utm_source=github&utm_medium=pr&utm_campaign=dex-outreach)
