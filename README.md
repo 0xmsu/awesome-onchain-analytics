@@ -62,4 +62,5 @@
 * [Token Terminal](https://tokenterminal.com)
 * [Glass Node](https://www.glassnode.com)
 * [Messari](https://www.messari.io)
+* [Sharpe](https://www.sharpe.ai) - AI-driven trading intelligence for derivatives positioning, DEX flow, stablecoins, narratives, exchange listings, and news.
 * [The Graph](https://thegraph.com)
