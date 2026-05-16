@@ -36,6 +36,7 @@
 * [Mapfle Finance](https://dune.com/scottincrypto/Maple-Deposits)
 * [Flow vs L1](https://app.flipsidecrypto.com/dashboard/flow-vs-l-1-s-0-C8jE)
 * [Arbitrum Odyssey](https://www.footprint.network/@1chioku/Arbitrum-Odyssey)
+* [Pharos](https://pharos.watch/) - Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, and blacklist events.
 
 ## Development
 
