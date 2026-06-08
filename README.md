@@ -42,6 +42,7 @@
 * [Brownie](https://eth-brownie.readthedocs.io/en/stable/index.html) - Brownie is a Python-based development and testing framework for smart contracts targeting the Ethereum Virtual Machine.
 * [dbt](https://courses.getdbt.com/collections) - dbt centralizes your analytics code and enables software engineering-style guardrails for data teams
 * [Eth-Abi](https://github.com/ethereum/eth-abi) - Python utilities for working with Ethereum ABI definitions
+* [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring for AI agents on Solana. Verify agent wallet identity and reputation before x402 micropayments. Free MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 
 ## Documents
 
