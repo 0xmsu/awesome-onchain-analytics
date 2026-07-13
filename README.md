@@ -47,6 +47,8 @@
 
 * [Ethereum RPC Methods](https://blog.infura.io/post/ethereum-rpcs-methods)
 * [Guide to Web3 Data: Thinking, Tools, and Teams](https://ath.mirror.xyz/w2cxg5OP1OEcqvSgsEjSSyKRJhPmam0w-fXGogiG-8g)
+* [Builder Codes and ERC-8021 Explained: How to Solve Onchain Attribution](https://formo.so/blog/builder-codes-erc-8021-explained)
+* [What is Web3 Attribution? How to Build an Onchain Attribution System](https://formo.so/blog/web3-attribution-onchain-attribution-system)
 
 ## Tutorials
 
@@ -63,3 +65,4 @@
 * [Glass Node](https://www.glassnode.com)
 * [Messari](https://www.messari.io)
 * [The Graph](https://thegraph.com)
+* [Formo](https://formo.so)
