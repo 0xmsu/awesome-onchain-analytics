@@ -42,6 +42,11 @@
 * [Brownie](https://eth-brownie.readthedocs.io/en/stable/index.html) - Brownie is a Python-based development and testing framework for smart contracts targeting the Ethereum Virtual Machine.
 * [dbt](https://courses.getdbt.com/collections) - dbt centralizes your analytics code and enables software engineering-style guardrails for data teams
 * [Eth-Abi](https://github.com/ethereum/eth-abi) - Python utilities for working with Ethereum ABI definitions
+* [Builder Codes](https://formo.so/tools/builder-codes) - Encode, decode, and validate ERC-8021 builder codes for onchain transaction attribution.
+* [Wei Converter](https://formo.so/tools/wei-converter) - Convert between Wei, Gwei, and ETH without manual calculations.
+* [Address Checksum](https://formo.so/tools/address-checksum) - Validate and convert Ethereum and EVM addresses to EIP-55 checksum format.
+* [Calldata Decoder](https://formo.so/tools/calldata-decoder) - Decode Ethereum and EVM transaction calldata into readable function calls, selectors, and parameters.
+* [Formo Analytics Calculators](https://formo.so/tools) - Free calculators for wallet LTV, CAC, churn, conversion rate, and campaign ROI in crypto and DeFi apps.
 
 ## Documents
 
