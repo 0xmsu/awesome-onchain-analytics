@@ -63,3 +63,5 @@
 * [Glass Node](https://www.glassnode.com)
 * [Messari](https://www.messari.io)
 * [The Graph](https://thegraph.com)
+* [HostDeFi](https://hostdefi.com) - Free token-safety scanner for Solana and EVM tokens: A+–F grades from on-chain checks, keyless REST API, hosted MCP server.
+
